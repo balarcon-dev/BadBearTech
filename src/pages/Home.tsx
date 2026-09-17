@@ -62,7 +62,7 @@ function Catalog() {
       </div>
       <div className="results" aria-live="polite">
         {products.length} {products.length === 1 ? "producto" : "productos"} ·
-        Precios y disponibilidad a confirmar
+        Stock actualizado
       </div>
       <div className="product-grid">
         {products.map((p) => (
@@ -166,7 +166,14 @@ function Home() {
               <span className="eyebrow">{p.label}</span>
               <h2>{p.title}</h2>
               <p>{p.description}</p>
-              {p.price !== null && <strong>{formatPrice(p.price)}</strong>}
+              {p.price !== null && (
+                <div className="promo-price">
+                  {p.oldPrice && p.oldPrice > p.price && (
+                    <del>{formatPrice(p.oldPrice)}</del>
+                  )}
+                  <strong>{formatPrice(p.price)}</strong>
+                </div>
+              )}
               <WhatsApp text={p.whatsappText}>
                 Consultar combo <ArrowUpRight size={18} />
               </WhatsApp>

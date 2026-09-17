@@ -535,6 +535,19 @@ nav a:hover {
   max-width: 360px;
   font-size: 14px;
 }
+.promo-price {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 22px 0;
+}
+.promo-price del {
+  color: #a49da6;
+  font-size: 16px;
+}
+.promo-price strong {
+  margin: 0;
+}
 .promo .button {
   margin-top: 14px;
 }

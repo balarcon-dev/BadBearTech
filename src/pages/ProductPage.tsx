@@ -92,7 +92,7 @@ function ProductPage() {
               ))}
             </div>
           )}
-          {p.images.length > 0 && (
+          {p.images.some((image) => image.kind !== "photo") && (
             <p className="image-note">
               Imagen promocional de BadBear. Consultá fotos del diseño actual
               antes de comprar.
