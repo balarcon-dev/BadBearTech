@@ -1,0 +1,131 @@
+{
+  "business": {
+    "name": "BadBear Tech",
+    "whatsappNumber": "",
+    "instagram": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61594425864792",
+    "siteUrl": "",
+    "logo": "/images/logo.webp",
+    "notice": ""
+  },
+  "products": [
+    {
+      "id": "ps4-especial-naranja",
+      "slug": "joystick-ps4-especial-naranja",
+      "name": "Joystick PS4 — Naranja Especial",
+      "shortName": "Naranja Especial",
+      "category": "PS4",
+      "description": "Diseño naranja con detalles azul oscuro para que tu setup no pase desapercibido.",
+      "price": 35000,
+      "images": [
+        {
+          "src": "/images/products/ps4-especial-naranja-1.webp",
+          "kind": "photo",
+          "alt": "Joystick PS4 Naranja Especial con detalles azul oscuro"
+        },
+        {
+          "src": "/images/products/ps4-especial-naranja-2.webp",
+          "kind": "photo",
+          "alt": "Detalle frontal del Joystick PS4 Naranja Especial"
+        }
+      ],
+      "stockStatus": "ultimas",
+      "featured": true,
+      "badge": "PROMO X2",
+      "specs": []
+    },
+    {
+      "id": "ps4-especial-cian",
+      "slug": "joystick-ps4-especial-cian",
+      "name": "Joystick PS4 — Cian Especial",
+      "shortName": "Cian Especial",
+      "category": "PS4",
+      "description": "Base cian con detalles bordó: un diseño especial para jugar con estilo propio.",
+      "price": 35000,
+      "images": [
+        {
+          "src": "/images/products/ps4-especial-cian.webp",
+          "kind": "photo",
+          "alt": "Joystick PS4 Cian Especial con detalles bordó"
+        }
+      ],
+      "stockStatus": "ultimas",
+      "featured": true,
+      "badge": "PROMO X2",
+      "specs": []
+    },
+    {
+      "id": "ps4-especial-verde",
+      "slug": "joystick-ps4-especial-verde",
+      "name": "Joystick PS4 — Verde Especial",
+      "shortName": "Verde Especial",
+      "category": "PS4",
+      "description": "Verde profundo con detalles blancos y botones de color. Un diseño distinto para tu setup.",
+      "price": 35000,
+      "images": [
+        {
+          "src": "/images/products/ps4-especial-verde.webp",
+          "kind": "photo",
+          "alt": "Joystick PS4 Verde Especial con detalles blancos"
+        }
+      ],
+      "stockStatus": "ultimas",
+      "featured": true,
+      "badge": "PROMO X2",
+      "specs": []
+    },
+    {
+      "id": "ps4-liso",
+      "slug": "joystick-ps4-liso",
+      "name": "Joystick PS4 — Liso",
+      "shortName": "PS4 Liso",
+      "category": "PS4",
+      "description": "El clásico que siempre va. Consultanos por el color disponible al momento de tu consulta.",
+      "price": 30000,
+      "images": [
+        {
+          "src": "/images/products/ps4-liso-blanco.webp",
+          "kind": "photo",
+          "alt": "Joystick PS4 liso blanco"
+        },
+        {
+          "src": "/images/products/ps4-liso-azul.webp",
+          "kind": "photo",
+          "alt": "Joystick PS4 liso azul"
+        },
+        {
+          "src": "/images/products/ps4-liso-rojo.webp",
+          "kind": "photo",
+          "alt": "Joystick PS4 liso rojo"
+        }
+      ],
+      "stockStatus": "ultimas",
+      "featured": false,
+      "badge": null,
+      "specs": []
+    }
+  ],
+  "promotions": [
+    {
+      "id": "duo",
+      "enabled": true,
+      "title": "Dos especiales. Un mejor precio.",
+      "description": "Combiná dos diseños especiales —Naranja, Cian o Verde— por $65.000. Válida hasta agotar stock.",
+      "label": "PROMO X2 · DISEÑOS ESPECIALES",
+      "price": 65000,
+      "oldPrice": 70000,
+      "image": "/images/products/ps4-especial-naranja-1.webp",
+      "whatsappText": "Hola BadBear 👋 Quiero la promo de 2 joysticks especiales por $65.000. Me interesan:"
+    },
+    {
+      "id": "especiales",
+      "enabled": false,
+      "title": "Diseños especiales",
+      "description": "",
+      "label": "",
+      "price": null,
+      "image": "",
+      "whatsappText": ""
+    }
+  ]
+}
